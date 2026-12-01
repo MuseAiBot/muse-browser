@@ -33,6 +33,10 @@ Plus the guardrail that makes it all safe: the browser only acts with explicit p
 pip install -r requirements.txt
 python -m playwright install chromium
 
+# Configure (required before first start)
+export MUSEBROWSER_TOKEN="pick-a-strong-secret"   # required — API bearer token
+export MUSEBROWSER_HOME="$HOME/.muse-browser"     # where profiles + history live
+
 # Start the API server
 python -m server.api
 

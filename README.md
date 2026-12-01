@@ -1,3 +1,5 @@
+![MuseAi](docs/header.png)
+
 # muse-browser
 
 **An open-source persistent browser for AI agents — a Linux VM browser with memory. No more permanent incognito mode.**

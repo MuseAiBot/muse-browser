@@ -1,6 +1,8 @@
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c5cfc,100:f472b6&height=180&section=header&text=muse-browser&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="muse-browser banner" />
 # muse-browser
+
+![muse-browser](assets/hero.svg)
 > Open-source persistent browser for AI agents — a Linux VM browser with memory. No more permanent incognito mode.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)

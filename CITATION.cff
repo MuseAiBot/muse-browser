@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use muse-browser, please cite it as below."
+type: software
+title: muse-browser
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Open-source persistent browser for AI agents — a Linux VM browser with memory. No more permanent incognito mode."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+repository-code: "https://github.com/MuseAiBot/muse-browser"
+url: "https://museaibot.github.io/muse-browser/"
+license: MIT
+keywords:
+  - ai-agents
+  - automation
+  - browser
+  - fedpromptly
+  - linux
+  - museai
+  - museaiagent
+  - museaiagentic

@@ -2,7 +2,7 @@
 
 # muse-browser
 
-![muse-browser](assets/hero.svg)
+
 > Open-source persistent browser for AI agents — a Linux VM browser with memory. No more permanent incognito mode.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
